@@ -117,9 +117,3 @@ A acurácia elevada pode ser enganosa em datasets desbalanceados.
 - Criar visualizações dos dados  
 - Desenvolver uma interface ou API  
 - Simular um sistema real de detecção de fraude  
-
----
-
-## 👩‍💻 Autora
-
-Projeto desenvolvido como parte do aprendizado em Machine Learning e Ciência de Dados, com foco em aplicações reais no setor financeiro.
