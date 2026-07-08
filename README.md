@@ -1,6 +1,6 @@
-# 💳 Detecção de Fraudes com Machine Learning
+# Detecção de Fraudes com Machine Learning
 
-## 📌 Visão Geral
+## Visão Geral
 
 Este projeto tem como objetivo desenvolver um modelo de Machine Learning capaz de identificar transações fraudulentas em cartões de crédito.
 
@@ -8,7 +8,7 @@ A proposta simula um cenário real do setor financeiro, onde o principal desafio
 
 ---
 
-## 🧠 Problema de Negócio
+## Problema de Negócio
 
 Instituições financeiras precisam minimizar perdas causadas por fraudes sem prejudicar a experiência do cliente.
 
@@ -19,7 +19,7 @@ Isso gera um trade-off importante entre:
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Desenvolver um modelo de classificação que responda:
 
@@ -27,7 +27,7 @@ Desenvolver um modelo de classificação que responda:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - Fonte: Credit Card Fraud Detection (Kaggle)  
 - Dados anonimizados por segurança  
@@ -37,7 +37,7 @@ Desenvolver um modelo de classificação que responda:
 
 ---
 
-## ⚙️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - Python  
 - pandas  
@@ -45,7 +45,7 @@ Desenvolver um modelo de classificação que responda:
 
 ---
 
-## 🏗️ Etapas do Projeto
+## Etapas do Projeto
 
 ### 1. Carregamento dos Dados
 - Leitura e análise inicial do dataset  
@@ -66,17 +66,17 @@ Métricas utilizadas:
 
 ---
 
-## 📈 Resultados
+## Resultados
 
 
 ---
 
-## 🧠 Análise dos Resultados
+## Análise dos Resultados
 
 - O modelo apresentou boa **precision (0.80)** para fraudes  
 - Porém, o **recall (0.50)** indica que apenas metade das fraudes foram detectadas  
 
-### ⚠️ Insight Importante
+### Insight Importante
 
 A acurácia elevada pode ser enganosa em datasets desbalanceados.
 
@@ -84,7 +84,7 @@ A acurácia elevada pode ser enganosa em datasets desbalanceados.
 
 ---
 
-## ⚠️ Desafios do Projeto
+## Desafios do Projeto
 
 - Forte desbalanceamento de classes  
 - Trade-off entre segurança e experiência do cliente  
@@ -92,7 +92,7 @@ A acurácia elevada pode ser enganosa em datasets desbalanceados.
 
 ---
 
-## 🔧 Possíveis Melhorias
+## Possíveis Melhorias
 
 - Balanceamento de dados (undersampling / oversampling)  
 - Testar modelos mais robustos (Random Forest, Gradient Boosting)  
@@ -102,7 +102,7 @@ A acurácia elevada pode ser enganosa em datasets desbalanceados.
 
 ---
 
-## 🎯 Aprendizados
+## Aprendizados
 
 - Construção de um pipeline completo de Machine Learning  
 - Trabalho com dados reais e desbalanceados  
@@ -111,7 +111,7 @@ A acurácia elevada pode ser enganosa em datasets desbalanceados.
 
 ---
 
-## 🚀 Próximos Passos
+## Próximos Passos
 
 - Melhorar a performance do modelo  
 - Criar visualizações dos dados  
